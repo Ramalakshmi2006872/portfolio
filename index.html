@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramalakshmi | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <header class="navbar">
+    <h1 class="logo">Portfolio</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Hi, I'm <span>M.Ramalakshmi</span></h2><br>
+    
+      <h4>Web Developer | Full Stack Aspirant</h4>
+      <button onclick="goToContact()">Hire Me</button>
+    </div>
+
+    <div class="hero-img">
+      <img src="portpic.jpg"alt="Profile Image">
+    </div>
+  </section>
+
+  <section id="about"class="about">
+    <h2>About Me</h2><br>
+    <p>I am a frontend developer with hands-on experience in HTML,CSS and JavaScript.</p> <br>
+    <p>I enjoy building responsive websites and I have a created projects.</p></section><br>
+  </section>
+
+  <section id="skills"class="skills">
+    <h2>My Skills</h2>
+    <div class="skill">
+      <span>HTML</span>
+      <div class="bar"><div class="progress html"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>CSS</span>
+      <div class="bar"><div class="progress css"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>JavaScript</span>
+      <div class="bar"><div class="progress js"></div></div>
+    </div>
+  </section>
+  
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="project-box">
+        <h3>Skill Fit</h3>
+        <p>
+          Skill Fit is a web-based project designed to help users identify and improve their skills.
+          Built using HTML,CSS and JavaScript.
+        </p>
+    </div>
+
+    <div class="project-box">
+      <h3>Rock Paper Scissors</h3>
+      <p>
+        A simple interactive game created using HTML, CSS and JavaScript.
+      </p>
+    </div>
+
+    <div class="project-box">
+      <h3>Portfolio website</h3>
+      <p>
+        A personal Portfolio website to showcase my skills and projects.
+      </p>
+    </div>
+  </section>
+ 
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button onclick="sendMessage()">Send</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0b1c2d;
+  color: #fff;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+ padding: 20px;
+  background: #071423;
+  position: sticky;
+  top: 0;
+}
+.navbar nav{
+  margin-top: 10px;
+}
+
+.navbar a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.hero-text {
+  max-width: 450px;
+  text-align: center;
+}
+
+.hero-text span {
+  color: #00bfff;
+  text-align: center;
+}
+
+.hero button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #00bfff;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-img img {
+  width: 240px;
+  border-radius: 50%;
+}
+
+
+section {
+  padding: 60px 40px;
+}
+
+
+.skills {
+  max-width: 600px;
+}
+
+.skill {
+  margin-bottom: 20px;
+  padding: 20px 15px;
+}
+
+.skills .bar {
+  width: 55%;
+  height: 8px;
+  background: #333;
+  border-radius: 5px;
+  margin: 8px ;
+}
+
+.progress {
+  height: 8px;
+  background: #00bfff;
+  border-radius: 5px;
+}
+
+.html { width: 90%; }
+.css  { width: 85%; }
+.js   { width: 75%; }
+
+.projects{
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  
+}
+.project{
+  background: rgba(red, green, blue, alpha);
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.projects h2{
+  font-size: 32px;
+  margin-bottom: 40px;
+  text-align: center;
+  
+}
+.project-box {
+  background: #0d4883;
+  width: 280px;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 0 20px;
+}
+.project-box :hover{
+  transform: translateY(-8px);
+}
+.project-box h3{
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+.project-box p{
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e0e0e0;
+  
+}
+
+.contact {
+  max-width: 500px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.contact button {
+  width: 100%;
+  padding: 10px;
+  background: #00bfff;
+  border: none;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .skills .bar {
+    width: 80%;
+  }
+}
